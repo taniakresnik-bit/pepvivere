@@ -15,7 +15,7 @@ by the math to experienced users who still risk
 dangerous magnitude errors.
 
 ## How to Use It
-Link to your live deployed URL: (add after deployment)
+Link to your live deployed URL: https://peptide-draw-dream.lovable.app
 
 ## Built With
 - Tool: Lovable
